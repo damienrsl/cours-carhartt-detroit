@@ -1,0 +1,525 @@
+{
+ "titre": "La Detroit, deux prix",
+ "meta": "Cours · Veste Detroit · 25 min",
+ "chapo": "L'histoire de la Detroit, ce que la différence entre Carhartt WIP et Carhartt travail achète, comment reconnaître les versions et les faux, les pièges de taille, et les prix France lus le 7 décembre 2026.",
+ "img": "img/",
+ "photo_une": {
+  "src": "wip-ST-01.jpg",
+  "cap": "La Carhartt WIP Detroit Jacket, coloris Dusty H Brown, posée à plat : col en velours côtelé, zip doré, poche poitrine zippée, étiquette carrée sur la poitrine. Photo : photo officielle Carhartt WIP"
+ },
+ "credits_titre": "Sources, liens et détail des relevés : <a href='https://github.com/damienrsl/cours-carhartt-detroit/blob/main/recherche.md'>recherche.md</a>. Prix lus le 07/12/2026 sur les sites Carhartt et Carhartt WIP France ; « indirect » = lu dans un moteur de recherche. Histoire de la marque : cours précédent « Carhartt, Carhartt WIP ». Tous les cours : <a href='https://damienrsl.github.io/cours-vetement/'>le hub</a>. Photos :",
+ "credits": [
+  "Detroit Jacket, OG Detroit : photos officielles Carhartt WIP",
+  "Duck Detroit J01 : photos officielles Carhartt",
+  "Cotton duck, Clescelius, CC BY-SA 3.0, Wikimedia Commons",
+  "Carhartt logo tab Rugged Flex Duck fabric, Olgierd Rudak, CC0, Wikimedia Commons"
+ ],
+ "chapitres": [
+  {
+   "titre": "Essentiel",
+   "accroche": "En France, la même silhouette de Detroit coûte 169,99 € chez Carhartt travail et 199 à 279 € chez Carhartt WIP ; l'écart paie la coupe, les versions et l'étiquette, pas une durabilité prouvée.",
+   "chiffre": {
+    "v": "29 €",
+    "t": "d'écart en France entre deux Detroit doublées en toile de 12 oz : la J01 Iconic Carhartt (169,99 €) et la WIP Detroit Winter (199 €)."
+   },
+   "paras": [
+    "La Detroit est une veste courte en toile de coton épaisse, avec un col en velours côtelé, un zip central doré et une poche poitrine zippée. Carhartt la vend sous deux étiquettes : la ligne travail, d'origine américaine, et Carhartt WIP, la ligne mode née pour l'Europe. En France, le nom recouvre donc quatre prix lus le 7 décembre : 169,99 € pour la J01 Iconic, 199 € pour la WIP Detroit Winter, 209 € pour la WIP Detroit non doublée, 279 € pour la WIP OG Detroit.",
+    "Ce que l'écart achète est précis. Chez WIP : une coupe un peu plus courte, une étiquette carrée tissée, des versions vieillies ou en denim, et une fabrication surtout en Tunisie d'après des revendeurs. Chez la ligne travail : une coupe décontractée avec queue de pie, un coupe-vent intégré et une doublure matelassée sur tout le corps. Les deux annoncent une toile de 12 oz, soit environ 407 g/m².",
+    "Ce que les sources ne disent pas : laquelle dure plus longtemps. Aucune comparaison de durabilité n'a été trouvée. L'honnêteté du verdict repose donc sur la coupe, le style, la doublure et le prix, pas sur une qualité prouvée. Aux États-Unis, la ligne travail est affichée 129,99 à 139,99 $, soit 118,6 à 127,8 € hors taxe de vente (relevé indirect)."
+   ],
+   "note": "À savoir : la J01 Iconic est doublée, la WIP Detroit à 209 € ne l'est pas. Comparer 169,99 € et 209 € est donc trompeur : la comparaison à doublure égale est 169,99 € contre 199 €.",
+   "tableau": {
+    "cols": [
+     "Version",
+     "Prix en France"
+    ],
+    "rows": [
+     [
+      "Carhartt J01 Iconic, doublée, coupe décontractée",
+      "169,99 €"
+     ],
+     [
+      "Carhartt WIP Detroit Winter, doublée",
+      "199 €"
+     ],
+     [
+      "Carhartt WIP Detroit, non doublée",
+      "209 €"
+     ],
+     [
+      "Carhartt WIP OG Detroit, ample, denim",
+      "279 €"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Ce que WIP ajoute",
+     "texte": "Coupe légèrement courte, Square Label tissé, versions vieillies ou en denim, tailles XS à XXL."
+    },
+    {
+     "titre": "Ce que la ligne travail ajoute",
+     "texte": "Doublure matelassée sur le corps, coupe-vent Wind Fighter, queue de pie, tailles S à 2XL en coupe décontractée."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Hors TVA de 20 %, la J01 vaut 141,66 € et la WIP Detroit non doublée 174,17 € : une partie de l'écart avec les prix américains est de la taxe, pas de la marque."
+    }
+   ],
+   "citation": "Même nom, même toile de 12 oz, trois coupes et quatre prix.",
+   "quiz": [
+    {
+     "q": "Quelle comparaison est juste, à doublure égale ?",
+     "options": [
+      "J01 Iconic 169,99 € contre WIP Detroit 209 €",
+      "J01 Iconic 169,99 € contre WIP Detroit Winter 199 €",
+      "WIP Detroit 209 € contre OG Detroit 279 €"
+     ],
+     "bonne": 1,
+     "ok": "La J01 et la Detroit Winter sont toutes deux doublées : 169,99 € contre 199 €, soit 29 € d'écart.",
+     "ko": "Non : la WIP Detroit à 209 € n'est pas doublée, la J01 l'est. La comparaison à doublure égale est la J01 contre la Detroit Winter."
+    }
+   ]
+  },
+  {
+   "titre": "Histoire",
+   "accroche": "La veste apparaît en 1954 sous le nom de Zipper Jacket ; elle ne s'appelle Detroit que depuis 1998, d'après l'archiviste de Carhartt.",
+   "chiffre": {
+    "v": "1998",
+    "t": "l'année où la veste prend le nom de Detroit, d'après l'archiviste de Carhartt cité par Gear Patrol."
+   },
+   "paras": [
+    "Carhartt naît à Detroit en 1889 : Hamilton Carhartt fait d'abord des salopettes pour les cheminots. La veste, elle, « débute en 1954 », d'après PopSci et Gear Patrol. Elle est alors en denim et plus courte. Pendant des années, on l'appelle Zipper Jacket, et on la décrit comme une veste de style Eisenhower.",
+    "Le nom de Detroit arrive tard. L'archiviste de Carhartt, Dave More, dit à Gear Patrol : « On ne l'appelait pas Detroit Jacket avant 1998. » Aucun des deux articles lus n'explique pourquoi Detroit. Un annonceur Grailed écrit qu'elle porte le nom de la ville d'origine de la marque, mais ce n'est pas une déclaration de Carhartt.",
+    "En Europe, la marque passe par WIP : Work in Progress devient distributeur exclusif de Carhartt en 1994 et reçoit en 1996 une licence pour fabriquer hors des États-Unis. Les originaux du label Tommy Boy Records peuvent coûter, d'après Gear Patrol, bien plus de 1 000 $."
+   ],
+   "note": "À savoir : un guide dit que la version duck marron arrive en 1955, après le denim bleu de 1954. Je n'ai pas trouvé cette date chez Carhartt : incertain. Le code J97 désigne selon Grailed la version à toile délavée aujourd'hui arrêtée ; le code J001 n'est relié à aucune période dans les sources lues.",
+   "liste": [
+    {
+     "titre": "1889",
+     "texte": "Hamilton Carhartt fonde la marque à Detroit, d'abord pour des salopettes de cheminot."
+    },
+    {
+     "titre": "1954",
+     "texte": "La veste apparaît, en denim, sous le nom de Zipper Jacket."
+    },
+    {
+     "titre": "1994 et 1996",
+     "texte": "WIP devient distributeur exclusif en Europe, puis reçoit une licence de fabrication."
+    },
+    {
+     "titre": "1998",
+     "texte": "La veste prend le nom de Detroit Jacket."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Une version « 2.0 » de 2019 ajoute une queue de pie et un duck délavé. PopSci décrit une « Re-Engineered » en 99 % coton et 1 % élasthanne, plus courte de 2 pouces : les deux textes ne parlent peut-être pas du même modèle."
+    }
+   ],
+   "photo": {
+    "src": "j01-brun.jpg",
+    "cap": "Un homme porte une Detroit brune à col en velours côtelé et poche poitrine zippée dans un atelier en bois, une scie à la main. Photo : photo officielle Carhartt"
+   },
+   "citation": "La Zipper Jacket de 1954 est devenue Detroit en 1998.",
+   "quiz": [
+    {
+     "q": "En quelle année la veste prend-elle le nom de Detroit Jacket ?",
+     "options": [
+      "1954",
+      "1989",
+      "1998"
+     ],
+     "bonne": 2,
+     "ok": "1998, d'après l'archiviste de Carhartt cité par Gear Patrol.",
+     "ko": "Non : 1954 est l'année de la veste, appelée alors Zipper Jacket. Le nom Detroit date de 1998."
+    }
+   ]
+  },
+  {
+   "titre": "Versions",
+   "accroche": "Quatre vestes se disent Detroit : seules deux sont doublées en couverture, et la toile change selon le modèle.",
+   "chiffre": {
+    "v": "12 oz",
+    "t": "le poids annoncé de la toile sur la J01 (407 g/m²) et sur la WIP Detroit : environ 407 g par mètre carré."
+   },
+   "paras": [
+    "La Carhartt J01 Iconic est la version travail. Sa fiche annonce du duck lavé 100 % coton de 12 oz, 407 g/m², une doublure matelassée sur le corps et du nylon matelassé aux manches, un pan arrière en queue de pie, un coupe-vent intégré, une étiquette cousue sur la poche. La coupe est décontractée, moins oversize qu'une coupe ample. Tailles S à 2XL.",
+    "La Carhartt WIP Detroit à 209 € est en toile Dearborn bio de 12 oz, non doublée, avec une silhouette légèrement courte et une étiquette carrée tissée. La WIP Detroit Winter à 199 € reprend la toile de 12 oz et ajoute une doublure couverture. La WIP OG Detroit à 279 € a une coupe ample, un peu boxy et oversize : en noir, elle est en denim de 13,5 oz et doublée ; d'autres coloris sont en Dearborn de 12 oz.",
+    "Le duck est une toile de coton lourde, plus serrée que la toile simple. Le poids en onces s'entend par yard carré : 12 oz équivaut à environ 407 g/m², chiffre que Carhartt écrit lui-même. L'unité exacte des 12 oz de WIP n'est pas précisée sur ses fiches : incertain.",
+    "Il existe une quatrième version travail, la Rugged Flex Re-engineered, plus légère, vue à 139,99 € dans un résumé de moteur. Ce n'est pas la même veste que la J01 : vérifier le nom et la référence avant de comparer."
+   ],
+   "note": "À savoir : la fiche Carhartt WIP donne la composition par matière (Dearborn bio 100 % coton) mais pas le pays de fabrication. D'après des revendeurs, la plupart des Detroit WIP sont fabriquées en Tunisie et marquées « imported ». Le lieu de fabrication de la J01 n'est pas sur sa fiche.",
+   "tableau": {
+    "cols": [
+     "Version",
+     "Toile et doublure"
+    ],
+    "rows": [
+     [
+      "J01 Iconic (Carhartt)",
+      "Duck lavé 12 oz, corps matelassé, queue de pie"
+     ],
+     [
+      "WIP Detroit",
+      "Dearborn bio 12 oz, non doublée, courte"
+     ],
+     [
+      "WIP Detroit Winter",
+      "Dearborn 12 oz, doublure couverture"
+     ],
+     [
+      "WIP OG Detroit (noire)",
+      "Denim 13,5 oz, doublée, ample"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Comment les reconnaître",
+     "texte": "J01 : étiquette Carhartt cousue sur la poche, queue de pie. WIP : Square Label tissé, pressions au bas du dos, code produit commençant par I0."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Les fiches WIP vendent aussi la Detroit en rinsed ou en stone canvas. Le coloris change la toile : relire la composition sur chaque fiche."
+    }
+   ],
+   "photo": {
+    "src": "og-st01.jpg",
+    "cap": "La Carhartt WIP OG Detroit noire délavée, à plat : col en velours côtelé, double zip, étiquette carrée, coupe ample. Photo : photo officielle Carhartt WIP"
+   },
+   "citation": "Quatre vestes, quatre toiles ou doublures : lis la référence avant de comparer.",
+   "quiz": [
+    {
+     "q": "Laquelle de ces Detroit est non doublée ?",
+     "options": [
+      "La WIP Detroit à 209 €",
+      "La J01 Iconic",
+      "La WIP Detroit Winter"
+     ],
+     "bonne": 0,
+     "ok": "La WIP Detroit à 209 € est en toile Dearborn non doublée.",
+     "ko": "Non : la J01 et la Detroit Winter sont doublées. C'est la WIP Detroit à 209 € qui ne l'est pas."
+    }
+   ]
+  },
+  {
+   "titre": "L'écart",
+   "accroche": "Entre WIP et travail, 29 à 39 € de plus achètent une coupe, une étiquette, une version et une fabrication ; la solidité n'est pas prouvée plus haute.",
+   "chiffre": {
+    "v": "39 €",
+    "t": "d'écart entre la J01 Iconic (169,99 €) et la WIP Detroit non doublée (209 €), mais cette dernière n'est pas doublée."
+   },
+   "paras": [
+    "Ce que l'écart achète, d'après ce qui est vérifiable. Une coupe : la WIP est légèrement courte, la J01 est décontractée avec une queue de pie. Une étiquette : un Square Label tissé chez WIP, une étiquette cousue sur la poche chez Carhartt. Des versions : stone canvas, denim, OG chez WIP. Une fabrication : surtout la Tunisie chez WIP, d'après des revendeurs.",
+    "Ce que l'écart n'achète pas, ou pas de façon prouvée. Une toile plus lourde : les deux annoncent 12 oz. Une meilleure chaleur : la J01 a une doublure matelassée et un coupe-vent, ce que la WIP Detroit non doublée n'a pas. Une durée de vie plus longue : aucune source ne compare les deux.",
+    "À propos de la taxe : aux États-Unis, la J01 est affichée entre 129,99 et 139,99 $, soit 118,6 à 127,8 € hors taxe de vente. En France, 169,99 € TTC représentent 141,66 € hors TVA de 20 %. L'écart avec les États-Unis s'explique donc en partie par la TVA ; pour le reste, je n'ai pas de source.",
+    "Un blog américain écrit que la WIP coûte 100 $ de plus que la Detroit standard : c'est un chiffre ancien, pour les États-Unis, à ne pas citer comme prix actuel."
+   ],
+   "note": "À savoir : la fiche WIP ne dit pas où est fabriquée la Detroit. Le chiffre « Tunisie » vient de revendeurs (Stridewise, Urban Industry) et de la page durabilité de WIP, qui dit qu'environ un tiers de ses vêtements y est fabriqué. Pour la ligne travail, rien n'est lu.",
+   "tableau": {
+    "cols": [
+     "Ce qui change",
+     "WIP contre travail"
+    ],
+    "rows": [
+     [
+      "Coupe",
+      "Courte, ou ample (OG) contre décontractée, queue de pie"
+     ],
+     [
+      "Étiquette",
+      "Square Label tissé contre étiquette cousue sur la poche"
+     ],
+     [
+      "Doublure",
+      "Aucune, couverture ou OG contre matelassée"
+     ],
+     [
+      "Fabrication",
+      "Surtout Tunisie (revendeurs) contre non lue"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Prix France, 07/12/2026",
+     "texte": "J01 169,99 € · WIP Winter 199 € · WIP 209 € · OG 279 €."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Conversion au taux BCE du 27/11/2026 (1 € = 1,0957 $) : 129,99 $ = 118,6 € et 139,99 $ = 127,8 €. Ces prix américains viennent d'un résumé de moteur : carhartt.com refuse les robots."
+    }
+   ],
+   "photo": {
+    "src": "duck.jpg",
+    "cap": "Un gros plan sur une toile de coton duck verte, à l'armure serrée, avec un pli diagonal. Photo : Clescelius, CC BY-SA 3.0"
+   },
+   "citation": "La même toile de 12 oz : l'écart paie la coupe et le nom, pas un autre tissu.",
+   "quiz": [
+    {
+     "q": "Que ne peut-on pas affirmer sur l'écart de prix ?",
+     "options": [
+      "Que la WIP est légèrement plus courte",
+      "Que la WIP dure plus longtemps",
+      "Que la J01 est doublée"
+     ],
+     "bonne": 1,
+     "ok": "Aucune source ne compare la durabilité des deux : on ne peut pas l'affirmer.",
+     "ko": "Non : la coupe et la doublure sont des faits des fiches. C'est la durabilité plus longue de la WIP qui n'est pas prouvée."
+    }
+   ]
+  },
+  {
+   "titre": "Tailles",
+   "accroche": "La WIP se taille XS à XXL, la J01 S à 2XL ; et la WIP OG est 12 cm plus ample que la WIP Detroit en taille M.",
+   "chiffre": {
+    "v": "12 cm",
+    "t": "d'écart de tour de poitrine entre la WIP Detroit (112 cm) et la WIP OG Detroit (124 cm) en taille M, d'après les fiches du 30/11."
+   },
+   "paras": [
+    "Chez WIP, la fiche publie la largeur de poitrine à plat : 56 cm en M pour la Detroit, soit 112 cm de tour, et 62 cm pour l'OG Detroit, soit 124 cm. L'OG est donc nettement plus ample : c'est voulu, la fiche parle d'une coupe originale, boxy et oversize.",
+    "Chez Carhartt travail, les tailles sont « standard » de S à 2XL, en coupe décontractée. La table de tailles américaine donne pour la M une poitrine de 38 à 40 pouces, soit 96,5 à 101,6 cm : ce sont des mesures du corps, pas de la veste. Les mesures de la veste ne sont pas lues.",
+    "Les conseils de taille se contredisent. Un guide dit de prendre sa taille habituelle, une de plus pour un gros pull sous la veste. Un client de carhartt.com écrit être descendu d'une taille et un autre trouve les manches un peu longues. PopSci note que la Re-Engineered est environ un pouce plus petite en poitrine que la WIP. Aucun avis n'est un fait : mieux vaut mesurer une veste que l'on possède déjà.",
+    "Piège sur Vinted : une annonce « M » peut être une WIP, une OG ou une travail américaine. Demande la largeur de poitrine à plat et compare avec les 56 et 62 cm."
+   ],
+   "note": "À savoir : les avis de taille viennent de blogs et de clients et se contredisent. Les mesures de 56 et 62 cm viennent du relevé du 30/11 des fiches WIP France, et pas de la fiche du 07/12.",
+   "tableau": {
+    "cols": [
+     "Taille M",
+     "Mesure"
+    ],
+    "rows": [
+     [
+      "WIP Detroit",
+      "56 cm à plat, soit 112 cm de tour"
+     ],
+     [
+      "WIP OG Detroit",
+      "62 cm à plat, soit 124 cm de tour"
+     ],
+     [
+      "Carhartt (corps)",
+      "Poitrine du corps 96,5 à 101,6 cm"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Le geste de taille",
+     "texte": "Pose ta veste préférée à plat, mesure d'une aisselle à l'autre, compare avec la largeur à plat de la fiche."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Une page britannique de Carhartt donne « relaxed fit 46-49 pouces » sans dire pour quelle taille : à ne pas utiliser."
+    }
+   ],
+   "citation": "Mesure à plat d'une aisselle à l'autre : c'est la seule taille qui ne ment pas.",
+   "quiz": [
+    {
+     "q": "En taille M, laquelle est la plus ample ?",
+     "options": [
+      "La WIP Detroit (112 cm de tour)",
+      "La WIP OG Detroit (124 cm de tour)",
+      "Elles sont identiques"
+     ],
+     "bonne": 1,
+     "ok": "L'OG Detroit : 62 cm à plat contre 56 cm pour la Detroit.",
+     "ko": "Non : l'OG Detroit mesure 62 cm de poitrine à plat, la Detroit 56 cm."
+    }
+   ]
+  },
+  {
+   "titre": "Faux",
+   "accroche": "Aucun indice isolé ne prouve qu'une Detroit est vraie : il faut en combiner plusieurs, et vérifier que la ligne (WIP ou travail) correspond à l'étiquette.",
+   "chiffre": {
+    "v": "I0",
+    "t": "les deux premiers caractères des codes produit des fiches WIP (I034819, I037535), à rapprocher de la fiche officielle."
+   },
+   "paras": [
+    "Les guides de contrefaçons viennent de revendeurs et de services d'authentification payants, pas de Carhartt. Ils se recoupent sur quelques points : l'étiquette intérieure (orthographe, instructions de lavage, bords nets), le code produit, le zip, les coutures, le col, le prix. Aucun n'est concluant à lui seul, et une étiquette authentique peut être copiée.",
+    "Le premier réflexe : retrouver la fiche officielle du modèle. Les codes WIP, du type I034819, sont les mêmes sur les sites français et japonais pour les neuf références comparées. Une étiquette WIP sur une coupe de travail est un signal d'alerte, d'après Friptadium. Il faut aussi vérifier que le code appartient à la bonne ligne.",
+    "Sur Vinted, seuls les articles authentiques sont autorisés : une contrefaçon fait supprimer l'annonce et suspendre le compte. Le site peut demander une preuve d'authenticité pour certaines marques. Un prix très bas sans facture ni photos de l'étiquette est un signal d'alerte. Le prix médian des Detroit WIP en annonce, le 30/11, était de 135 €, avec un minimum de 85 € et un maximum de 425 €.",
+    "Carhartt Reworked est le programme de seconde main de la marque : chaque pièce est inspectée, d'après un résumé de moteur."
+   ],
+   "note": "À savoir : aucune documentation officielle de Carhartt ou de WIP sur les contrefaçons n'a été trouvée. Les repères viennent de Stickabush, Friptadium et POIZON, tous revendeurs ou services payants. Ce sont des croyances, pas des faits.",
+   "liste": [
+    {
+     "titre": "1. L'étiquette intérieure",
+     "texte": "Orthographe, composition, lavage, taille : tout doit correspondre au carton et au modèle."
+    },
+    {
+     "titre": "2. Le code produit",
+     "texte": "WIP : I0xxxxx, à retrouver sur la fiche officielle. Un code qui ne mène à rien est un très mauvais signe."
+    },
+    {
+     "titre": "3. Le zip et les coutures",
+     "texte": "Un zip qui roule sans accroc, des coutures droites et serrées, un col qui garde sa forme."
+    },
+    {
+     "titre": "4. Le prix et l'annonce",
+     "texte": "Facture, photos de l'étiquette, vendeur. Liens Vinted à ouvrir à la main, non testés : https://www.vinted.fr/catalog?search_text=carhartt%20wip%20detroit%20jacket · https://www.vinted.fr/catalog?search_text=carhartt%20detroit%20j01 · https://www.vinted.fr/catalog?search_text=carhartt%20j001"
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Vinted propose en option une « Vérification de l'article » ; son prix n'a pas été lu."
+    }
+   ],
+   "photo": {
+    "src": "etiquette.jpg",
+    "cap": "L'étiquette Carhartt carrée, grise avec le « C » orange tissé et le mot « carhartt », cousue sur une toile duck orange. Photo : Olgierd Rudak, CC0"
+   },
+   "citation": "Un indice ne suffit pas : on en combine plusieurs.",
+   "quiz": [
+    {
+     "q": "Comment commence le code produit d'une Carhartt WIP ?",
+     "options": [
+      "I0",
+      "J1",
+      "W0"
+     ],
+     "bonne": 0,
+     "ok": "I0, comme I034819 ou I037535 sur les fiches lues.",
+     "ko": "Non : les codes WIP lus commencent par I0 (I034819, I037535). J01 est le nom d'une veste travail."
+    }
+   ]
+  },
+  {
+   "titre": "En main",
+   "accroche": "Cinq gestes de dix secondes sur la veste suffisent pour reconnaître la version et voir ce que la différence de prix achète.",
+   "chiffre": {
+    "v": "5",
+    "t": "gestes à répéter sur les deux vestes, dans le même ordre, pour comparer juste."
+   },
+   "paras": [
+    "Aucun de ces gestes ne vient d'un test publié : ce sont des gestes de contrôle courants. Ils servent à rendre visible, devant la caméra, ce que la fiche annonce. Le dos montre bien la différence de coupe : pressions au bas du dos chez la WIP, queue de pie chez la J01.",
+    "Retourne ensuite l'étiquette intérieure. C'est le seul endroit où la composition, la taille et le code sont écrits ensemble, et le seul moyen de vérifier que la veste correspond à la fiche."
+   ],
+   "versus": [
+    {
+     "src": "wip-ST-02.jpg",
+     "cap": "Le dos de la Carhartt WIP Detroit : bas droit avec deux pressions dorées, poignets à pressions, couture de col. Photo : photo officielle Carhartt WIP"
+    },
+    {
+     "src": "j01-noir.jpg",
+     "cap": "Le dos d'une Duck Detroit noire Carhartt : ourlet tombant en queue de pie, poignets boutonnés. Photo : photo officielle Carhartt"
+    }
+   ],
+   "liste": [
+    {
+     "titre": "1. Ouvre et regarde la doublure",
+     "texte": "Aucune doublure, couverture matelassée ou nylon aux manches : compare avec la fiche."
+    },
+    {
+     "titre": "2. Regarde le dos",
+     "texte": "Pressions au bas du dos ou queue de pie : la coupe se voit de dos."
+    },
+    {
+     "titre": "3. Retourne l'étiquette intérieure",
+     "texte": "Composition, taille, code produit : le code WIP commence par I0."
+    },
+    {
+     "titre": "4. Tire le zip et touche le col",
+     "texte": "Le zip doré glisse sans accroc, le velours côtelé garde sa forme."
+    },
+    {
+     "titre": "5. Plie la toile entre les doigts",
+     "texte": "Rigide ou lavée : la toile rigide est raide et le duck lavé est plus souple. Le poids de 12 oz ne se sent pas au toucher."
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Compare la largeur de poitrine à plat avec les 56 cm (WIP Detroit) ou 62 cm (OG) de la fiche."
+    }
+   ],
+   "citation": "Le dos, la doublure, l'étiquette : trois choses que la caméra voit.",
+   "quiz": [
+    {
+     "q": "Que montre le dos d'une Detroit ?",
+     "options": [
+      "Le poids de la toile en onces",
+      "La coupe : pressions au bas du dos ou queue de pie",
+      "Le pays de fabrication"
+     ],
+     "bonne": 1,
+     "ok": "Le dos montre la coupe : pressions au bas du dos chez la WIP, queue de pie chez la J01.",
+     "ko": "Non : le poids et le pays ne se voient pas de dos. Le dos montre la coupe."
+    }
+   ]
+  },
+  {
+   "titre": "Prix",
+   "accroche": "De 169,99 € pour la J01 à 279 € pour l'OG : les prix France lus le 7 décembre 2026, avec les liens et ce qui reste incertain.",
+   "chiffre": {
+    "v": "169,99 €",
+    "t": "la J01 Iconic Carhartt, la plus abordable des Detroit lues en France."
+   },
+   "paras": [
+    "Les prix du tableau sont en euros TTC, lus sur les sites officiels Carhartt et Carhartt WIP France le 7 décembre 2026 au soir. Aucun n'est un prix payé. Le 30/11, pendant le Black Friday, la Detroit WIP était soldée à 104,50 € et l'OG de 109,50 à 129,50 € ; le 7 décembre, la Detroit est revenue à 209 €.",
+    "Aux États-Unis, la ligne travail est affichée 129,99 à 139,99 $ sur carhartt.com, soit 118,6 à 127,8 € hors taxe de vente : relevé indirect, car le site refuse les robots. Sur Vinted, les prix demandés pour les Detroit WIP allaient de 85 à 425 € le 30/11, médiane 135 € : ce sont des annonces, jamais des ventes."
+   ],
+   "tableau": {
+    "cols": [
+     "Version",
+     "Prix lu le 07/12/2026"
+    ],
+    "rows": [
+     [
+      "Carhartt J01 Iconic (103828)",
+      "169,99 €"
+     ],
+     [
+      "Carhartt Rugged Flex Re-engineered (106234)",
+      "139,99 € (indirect)"
+     ],
+     [
+      "Carhartt WIP Detroit Winter",
+      "199 €"
+     ],
+     [
+      "Carhartt WIP Detroit",
+      "209 €"
+     ],
+     [
+      "Carhartt WIP OG Detroit (noire, denim)",
+      "279 €"
+     ],
+     [
+      "Carhartt J01, États-Unis",
+      "129,99 à 139,99 $ (indirect)"
+     ],
+     [
+      "Vinted, Detroit WIP (annonces, 30/11)",
+      "85 à 425 €, médiane 135 €"
+     ]
+    ]
+   },
+   "liste": [
+    {
+     "titre": "Liens officiels",
+     "texte": "J01 : https://www.carhartt.com/fr-fr/p/veste-en-coutil-detroit-j01-iconic/103828 · WIP Detroit : https://www.carhartt-wip.com/en-fr/p/detroit-jacket-dusty-h-brown-dusty-h-brown-stone-canvas-537 · WIP Winter : https://www.carhartt-wip.com/en-fr/p/detroit-jacket-hamilton-brown-tobacco-rigid-2191 · OG : https://www.carhartt-wip.com/en-fr/p/og-detroit-jacket-black-black-marble-dark-worn-34"
+    },
+    {
+     "titre": "Vinted, à ouvrir à la main (non testés)",
+     "texte": "https://www.vinted.fr/catalog?search_text=carhartt%20wip%20detroit%20jacket · https://www.vinted.fr/catalog?search_text=carhartt%20detroit%20j01"
+    },
+    {
+     "titre": "Détail, si tu veux",
+     "texte": "Un résumé de moteur affichait 159,99 € pour la J01 noire, la page lue 169,99 € : le prix peut varier selon le coloris."
+    }
+   ],
+   "citation": "Tous les prix datés du 7 décembre 2026 : à relire avant de les citer.",
+   "quiz": [
+    {
+     "q": "Combien coûte la J01 Iconic sur le site Carhartt France le 07/12/2026 ?",
+     "options": [
+      "139,99 €",
+      "169,99 €",
+      "209 €"
+     ],
+     "bonne": 1,
+     "ok": "169,99 €, lu sur la page du site français de Carhartt.",
+     "ko": "Non : 139,99 € est la Rugged Flex (indirect) et 209 € la WIP Detroit. La J01 Iconic est à 169,99 €."
+    }
+   ]
+  }
+ ]
+}

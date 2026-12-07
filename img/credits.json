@@ -1,0 +1,51 @@
+[
+ {
+  "nom": "wip-ST-01",
+  "titre": "Detroit Jacket (face)",
+  "licence": "photo produit de marque, citée en crédit",
+  "auteur": "Carhartt WIP",
+  "page": "https://www.carhartt-wip.com/en-fr/p/detroit-jacket-dusty-h-brown-dusty-h-brown-stone-canvas-537"
+ },
+ {
+  "nom": "wip-ST-02",
+  "titre": "Detroit Jacket (dos)",
+  "licence": "photo produit de marque, citée en crédit",
+  "auteur": "Carhartt WIP",
+  "page": "https://www.carhartt-wip.com/en-fr/p/detroit-jacket-dusty-h-brown-dusty-h-brown-stone-canvas-537"
+ },
+ {
+  "nom": "og-st01",
+  "titre": "OG Detroit Jacket noire",
+  "licence": "photo produit de marque, citée en crédit",
+  "auteur": "Carhartt WIP",
+  "page": "https://www.carhartt-wip.com/en-fr/p/og-detroit-jacket-black-black-marble-dark-worn-34"
+ },
+ {
+  "nom": "j01-brun",
+  "titre": "Veste en coutil Detroit J01 Iconic (photo d'ambiance)",
+  "licence": "photo produit de marque, citée en crédit",
+  "auteur": "Carhartt",
+  "page": "https://www.carhartt.com/fr-fr/p/veste-en-coutil-detroit-j01-iconic/103828"
+ },
+ {
+  "nom": "j01-noir",
+  "titre": "Veste en coutil Detroit J01 Iconic (dos)",
+  "licence": "photo produit de marque, citée en crédit",
+  "auteur": "Carhartt",
+  "page": "https://www.carhartt.com/fr-fr/p/veste-en-coutil-detroit-j01-iconic/103828"
+ },
+ {
+  "nom": "duck",
+  "titre": "Cotton duck.jpg",
+  "licence": "CC BY-SA 3.0",
+  "auteur": "Clescelius",
+  "page": "https://commons.wikimedia.org/wiki/File:Cotton_duck.jpg"
+ },
+ {
+  "nom": "etiquette",
+  "titre": "Carhartt logo tab Rugged Flex Duck fabric (2026-01-16).jpg",
+  "licence": "CC0",
+  "auteur": "Olgierd Rudak",
+  "page": "https://commons.wikimedia.org/wiki/File:Carhartt_logo_tab_Rugged_Flex_Duck_fabric_(2026-01-16).jpg"
+ }
+]
